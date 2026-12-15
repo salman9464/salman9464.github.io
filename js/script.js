@@ -47,8 +47,8 @@ allLinks.forEach(function (link) {
 
     // Close mobile navigation
     if (link.classList.contains("main-nav-item")) {
-      headerEl.classList.toggle("nav-open");
-      document.documentElement.classList.toggle("no-scroll");
+      headerEl.classList.remove("nav-open");
+      document.documentElement.classList.remove("no-scroll");
     }
   });
 });
